@@ -1,0 +1,102 @@
+@import "tailwindcss";
+
+@theme {
+  --font-cairo: "Cairo", system-ui, -apple-system, sans-serif;
+  --color-navy-deep: #001a66;
+  --color-navy-royal: #022c8f;
+  --color-navy-bright: #0c4cc9;
+  --color-brand-red: #c90d25;
+  --color-brand-red-dark: #9c071b;
+  --color-ice: #eef3fb;
+}
+
+@layer base {
+  html {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    scroll-behavior: smooth;
+    direction: rtl;
+  }
+
+  body {
+    font-family: "Cairo", system-ui, -apple-system, sans-serif;
+    background-color: #f4f7fc;
+    color: #0b1e4f;
+    overflow-x: hidden;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.font-cairo {
+  font-family: "Cairo", system-ui, -apple-system, sans-serif;
+}
+
+.hero-headline-stroke {
+  text-shadow:
+    0 2px 0 rgba(255, 255, 255, 0.96),
+    0 -2px 0 rgba(255, 255, 255, 0.96),
+    2px 0 0 rgba(255, 255, 255, 0.96),
+    -2px 0 0 rgba(255, 255, 255, 0.96),
+    0 8px 24px rgba(0, 26, 102, 0.22);
+}
+
+.hero-subline-stroke {
+  text-shadow:
+    0 1.5px 0 rgba(255, 255, 255, 0.95),
+    0 -1.5px 0 rgba(255, 255, 255, 0.95),
+    1.5px 0 0 rgba(255, 255, 255, 0.95),
+    -1.5px 0 0 rgba(255, 255, 255, 0.95),
+    0 4px 14px rgba(255, 255, 255, 0.9);
+}
+
+.glass-service-card {
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(235, 242, 252, 0.91) 100%
+  );
+  backdrop-filter: blur(8px);
+  box-shadow:
+    0 10px 26px rgba(0, 26, 102, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
+}
+
+.red-cta-gloss {
+  background: linear-gradient(180deg, #ee1c38 0%, #c90d25 58%, #9f071a 100%);
+  box-shadow:
+    0 6px 18px rgba(185, 12, 34, 0.38),
+    inset 0 1px 0 rgba(255, 255, 255, 0.45);
+}
+
+.red-cta-gloss:hover {
+  background: linear-gradient(180deg, #f62b46 0%, #d41029 58%, #aa081d 100%);
+  box-shadow:
+    0 8px 22px rgba(185, 12, 34, 0.46),
+    inset 0 1px 0 rgba(255, 255, 255, 0.55);
+}
+
+.navy-surface-gloss {
+  background: linear-gradient(135deg, #001c6d 0%, #05339d 52%, #002175 100%);
+}
+
+.ribbon-surface {
+  background: linear-gradient(180deg, #ffffff 0%, #edf2fa 100%);
+  box-shadow:
+    0 14px 36px rgba(0, 26, 102, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.95);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "العاقل للتخطيط والتصميم والإشراف الهندسي",
+  "description": "موقع شركة العاقل للهندسة والتصميم المعماري والإشراف على التنفيذ تحت إشراف المهندس عبدالعزيز داوؤد - اليمن، صنعاء.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
